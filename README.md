@@ -26,17 +26,17 @@ Each CulturePunk is one person, and there is only one of each. Every portrait ha
 <table>
 <tr>
 <td align="center" width="20%"><a href="https://culturepunks.app/cleopatra"><img src="images/cleopatra.png" width="130" alt="Cleopatra"></a><br><b>Cleopatra</b><br><sub>69–30 BC</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/leonardo-da-vinci"><img src="images/leonardo-da-vinci.png" width="130" alt="Leonardo da Vinci"></a><br><b>Leonardo da Vinci</b><br><sub>1452–1519</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/napoleon-bonaparte"><img src="images/napoleon-bonaparte.png" width="130" alt="Napoleon Bonaparte"></a><br><b>Napoleon Bonaparte</b><br><sub>1769–1821</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/vincent-van-gogh"><img src="images/vincent-van-gogh.png" width="130" alt="Vincent van Gogh"></a><br><b>Vincent van Gogh</b><br><sub>1853–1890</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/marie-curie"><img src="images/marie-curie.png" width="130" alt="Marie Curie"></a><br><b>Marie Curie</b><br><sub>1867–1934</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/zeus"><img src="images/zeus.png" width="130" alt="Zeus"></a><br><b>Zeus</b><br><sub>Ancient Greece</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/tutankhamun"><img src="images/tutankhamun.png" width="130" alt="Tutankhamun"></a><br><b>Tutankhamun</b><br><sub>1341–1323 BC</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/geronimo"><img src="images/geronimo.png" width="130" alt="Geronimo"></a><br><b>Geronimo</b><br><sub>1829–1909</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/harry-houdini"><img src="images/harry-houdini.png" width="130" alt="Harry Houdini"></a><br><b>Harry Houdini</b><br><sub>1874–1926</sub></td>
 </tr>
 <tr>
-<td align="center" width="20%"><a href="https://culturepunks.app/albert-einstein"><img src="images/albert-einstein.png" width="130" alt="Albert Einstein"></a><br><b>Albert Einstein</b><br><sub>1879–1955</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/frida-kahlo"><img src="images/frida-kahlo.png" width="130" alt="Frida Kahlo"></a><br><b>Frida Kahlo</b><br><sub>1907–1954</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/nikola-tesla"><img src="images/nikola-tesla.png" width="130" alt="Nikola Tesla"></a><br><b>Nikola Tesla</b><br><sub>1856–1943</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/william-shakespeare"><img src="images/william-shakespeare.png" width="130" alt="William Shakespeare"></a><br><b>William Shakespeare</b><br><sub>1564–1616</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/ludwig-van-beethoven"><img src="images/ludwig-van-beethoven.png" width="130" alt="Ludwig van Beethoven"></a><br><b>Ludwig van Beethoven</b><br><sub>1770–1827</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/leonardo-da-vinci"><img src="images/leonardo-da-vinci.png" width="130" alt="Leonardo da Vinci"></a><br><b>Leonardo da Vinci</b><br><sub>1452–1519</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/sherlock-holmes"><img src="images/sherlock-holmes.png" width="130" alt="Sherlock Holmes"></a><br><b>Sherlock Holmes</b><br><sub>Novel, 1887</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/joan-of-arc"><img src="images/joan-of-arc.png" width="130" alt="Joan of Arc"></a><br><b>Joan of Arc</b><br><sub>1412–1431</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/buffalo-bill"><img src="images/buffalo-bill.png" width="130" alt="Buffalo Bill"></a><br><b>Buffalo Bill</b><br><sub>1846–1917</sub></td>
+<td align="center" width="20%"><a href="https://culturepunks.app/blackbeard"><img src="images/blackbeard.png" width="130" alt="Blackbeard"></a><br><b>Blackbeard</b><br><sub>c. 1680–1718</sub></td>
 </tr>
 </table>
 
@@ -52,15 +52,28 @@ Where they were born, what they did, where they went and what they left behind. 
 
 <br>
 
+## Six rarities, six backgrounds
+
+The background of every portrait shows its rarity.
+
+<p align="center"><img src="images/rarity.png" width="100%" alt="Icon purple, Legend garnet, Epic orange, Rare blue, Uncommon green, Common grey"></p>
+
+| Icon | Legend | Epic | Rare | Uncommon | Common |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| **24** | **87** | **389** | **1,500** | **3,000** | **5,000** |
+| Purple | Garnet | Orange | Blue | Green | Grey |
+
+<br>
+
 ## The 24 Icons
 
-The gods, heroes and characters that everybody knows. Purple background, and the rarest of all.
+The gods, heroes and characters that everybody knows. The rarest of all.
 
 <p align="center"><img src="images/icons.png" width="100%" alt="The 24 Icons"></p>
 
 ## The 87 Legends
 
-The people who changed the world the most. Red background.
+The people who changed the world the most.
 
 <p align="center"><img src="images/legends.png" width="100%" alt="The 87 Legends"></p>
 
