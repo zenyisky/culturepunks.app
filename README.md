@@ -1,3 +1,5 @@
+<p align="center"><a href="https://culturepunks.app"><img src="images/logo.png" height="150" alt="The C of CulturePunks"></a></p>
+
 <p align="center"><a href="https://culturepunks.app"><img src="images/banner.webp" width="100%" alt="CulturePunks: a wall of pixel portraits of famous people"></a></p>
 
 <h2 align="center">10,000 of the most iconic people in history. One of each.</h2>
