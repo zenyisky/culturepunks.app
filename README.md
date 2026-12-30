@@ -104,4 +104,4 @@ The only website is [culturepunks.app](https://culturepunks.app) and the only X 
 
 <br>
 
-<p align="center"><sub>Art curated by <a href="https://x.com/zenyisky">@zenyisky</a> · Not affiliated with CryptoPunks · © 2026 CulturePunks</sub></p>
+<p align="center"><sub>Art curated by <a href="https://x.com/zenyisky">@zenyisky</a> · Not affiliated with CryptoPunks · © 2027 CulturePunks</sub></p>
