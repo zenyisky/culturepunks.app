@@ -23,24 +23,20 @@ Each CulturePunk is one person, and there is only one of each. Every portrait ha
 
 ## Meet some of them
 
-<table>
-<tr>
-<td align="center" width="20%"><a href="https://culturepunks.app/cleopatra"><img src="images/cleopatra.png" width="130" alt="Cleopatra"></a><br><b>Cleopatra</b><br><sub>69–30 BC</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/zeus"><img src="images/zeus.png" width="130" alt="Zeus"></a><br><b>Zeus</b><br><sub>Ancient Greece</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/tutankhamun"><img src="images/tutankhamun.png" width="130" alt="Tutankhamun"></a><br><b>Tutankhamun</b><br><sub>1341–1323 BC</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/geronimo"><img src="images/geronimo.png" width="130" alt="Geronimo"></a><br><b>Geronimo</b><br><sub>1829–1909</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/harry-houdini"><img src="images/harry-houdini.png" width="130" alt="Harry Houdini"></a><br><b>Harry Houdini</b><br><sub>1874–1926</sub></td>
-</tr>
-<tr>
-<td align="center" width="20%"><a href="https://culturepunks.app/leonardo-da-vinci"><img src="images/leonardo-da-vinci.png" width="130" alt="Leonardo da Vinci"></a><br><b>Leonardo da Vinci</b><br><sub>1452–1519</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/sherlock-holmes"><img src="images/sherlock-holmes.png" width="130" alt="Sherlock Holmes"></a><br><b>Sherlock Holmes</b><br><sub>Novel, 1887</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/joan-of-arc"><img src="images/joan-of-arc.png" width="130" alt="Joan of Arc"></a><br><b>Joan of Arc</b><br><sub>1412–1431</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/buffalo-bill"><img src="images/buffalo-bill.png" width="130" alt="Buffalo Bill"></a><br><b>Buffalo Bill</b><br><sub>1846–1917</sub></td>
-<td align="center" width="20%"><a href="https://culturepunks.app/blackbeard"><img src="images/blackbeard.png" width="130" alt="Blackbeard"></a><br><b>Blackbeard</b><br><sub>c. 1680–1718</sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://culturepunks.app/cleopatra"><img src="images/face-cleopatra.png" width="140" alt="Cleopatra, 69–30 BC"></a>
+<a href="https://culturepunks.app/zeus"><img src="images/face-zeus.png" width="140" alt="Zeus, Ancient Greece"></a>
+<a href="https://culturepunks.app/tutankhamun"><img src="images/face-tutankhamun.png" width="140" alt="Tutankhamun, 1341–1323 BC"></a>
+<a href="https://culturepunks.app/geronimo"><img src="images/face-geronimo.png" width="140" alt="Geronimo, 1829–1909"></a>
+<a href="https://culturepunks.app/harry-houdini"><img src="images/face-harry-houdini.png" width="140" alt="Harry Houdini, 1874–1926"></a>
+<a href="https://culturepunks.app/leonardo-da-vinci"><img src="images/face-leonardo-da-vinci.png" width="140" alt="Leonardo da Vinci, 1452–1519"></a>
+<a href="https://culturepunks.app/sherlock-holmes"><img src="images/face-sherlock-holmes.png" width="140" alt="Sherlock Holmes, Novel, 1887"></a>
+<a href="https://culturepunks.app/joan-of-arc"><img src="images/face-joan-of-arc.png" width="140" alt="Joan of Arc, 1412–1431"></a>
+<a href="https://culturepunks.app/buffalo-bill"><img src="images/face-buffalo-bill.png" width="140" alt="Buffalo Bill, 1846–1917"></a>
+<a href="https://culturepunks.app/blackbeard"><img src="images/face-blackbeard.png" width="140" alt="Blackbeard, c. 1680–1718"></a>
+</p>
 
-Click a face to open the life record.
+<p align="center">Click a face to open the life record.</p>
 
 <br>
 
@@ -56,12 +52,14 @@ Where they were born, what they did, where they went and what they left behind. 
 
 The background of every portrait shows its rarity.
 
-<p align="center"><img src="images/rarity.png" width="100%" alt="Icon purple, Legend garnet, Epic orange, Rare blue, Uncommon green, Common grey"></p>
-
-| Icon | Legend | Epic | Rare | Uncommon | Common |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| **24** | **87** | **389** | **1,500** | **3,000** | **5,000** |
-| Purple | Garnet | Orange | Blue | Green | Grey |
+<p align="center">
+<img src="images/rarity-icon.png" width="94" alt="Icon: 24">
+<img src="images/rarity-legend.png" width="94" alt="Legend: 87">
+<img src="images/rarity-epic.png" width="94" alt="Epic: 389">
+<img src="images/rarity-rare.png" width="94" alt="Rare: 1,500">
+<img src="images/rarity-uncommon.png" width="94" alt="Uncommon: 3,000">
+<img src="images/rarity-common.png" width="94" alt="Common: 5,000">
+</p>
 
 <br>
 
@@ -81,15 +79,20 @@ The people who changed the world the most.
 
 ## Who is inside
 
-| Film & TV | Music | Sport | Art & design | History |
-|:-:|:-:|:-:|:-:|:-:|
-| **2,500** | **2,264** | **1,368** | **976** | **943** |
+<p align="center">
+<img src="images/group-film-tv.png" width="140" alt="Film & TV: 2,500">
+<img src="images/group-music.png" width="140" alt="Music: 2,264">
+<img src="images/group-sport.png" width="140" alt="Sport: 1,368">
+<img src="images/group-art-design.png" width="140" alt="Art & design: 976">
+<img src="images/group-history.png" width="140" alt="History: 943">
+<img src="images/group-internet.png" width="140" alt="Internet: 495">
+<img src="images/group-writing.png" width="140" alt="Writing: 422">
+<img src="images/group-business-tech.png" width="140" alt="Business & tech: 416">
+<img src="images/group-science.png" width="140" alt="Science: 353">
+<img src="images/group-wisdom.png" width="140" alt="Wisdom: 239">
+</p>
 
-| Internet | Writing | Business & tech | Science | Wisdom |
-|:-:|:-:|:-:|:-:|:-:|
-| **495** | **422** | **416** | **353** | **239** |
-
-And the 24 Icons.
+<p align="center">And the 24 Icons.</p>
 
 <br>
 
